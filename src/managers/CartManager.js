@@ -1,4 +1,6 @@
-const fs = require('fs');
+import fs from "fs";
+
+
 
 class CartManager {
     constructor(path) {
@@ -36,21 +38,26 @@ class CartManager {
 
     addProductToCart(cartId, productId) {
         const carts = this.getCarts();
-        const cart = carts.find(c => c.id === cartId);
 
-        if (!cart) return null;
+        const cartIndex = carts.findIndex(c => c.id === cartId);
+        if (cartIndex === -1) return false;
 
-        const cartProduct = cart.products.find(p => p.product === productId);
+        const cart = carts[cartIndex];
 
-        if (cartProduct) {
-            cartProduct.quantity += 1;
+        const productIndex = cart.products.findIndex(p => p.product === productId);
+
+        if (productIndex !== -1) {
+            cart.products[productIndex].quantity += 1;
         } else {
             cart.products.push({ product: productId, quantity: 1 });
         }
 
-        this.saveCarts(carts);
-        return cart;
+        carts[cartIndex] = cart;
+        fs.writeFileSync(this.path, JSON.stringify(carts, null, 2));
+
+        return true;
     }
+
 }
 
-module.exports = CartManager;
+export default CartManager;

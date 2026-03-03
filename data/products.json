@@ -20,5 +20,79 @@
     "stock": 30,
     "category": "Categoría B",
     "thumbnails": []
+  },
+  {
+    "title": "Ejemplo",
+    "description": "sasda",
+    "code": "456",
+    "price": "12",
+    "stock": "10",
+    "category": "A"
+  },
+  {
+    "title": "Ejemplo",
+    "description": "sasda",
+    "code": "456",
+    "price": "12",
+    "stock": "10",
+    "category": "A"
+  },
+  {
+    "title": "Ejemplo",
+    "description": "sasda",
+    "code": "456",
+    "price": "12",
+    "stock": "10",
+    "category": "A"
+  },
+  {
+    "title": "sal",
+    "description": "consulta a consola",
+    "code": "45",
+    "price": "125",
+    "stock": "1000",
+    "category": "B"
+  },
+  {
+    "title": "Miel",
+    "description": "salada",
+    "code": "89456",
+    "price": "600",
+    "stock": "3",
+    "category": "X"
+  },
+  {
+    "title": "Arroz",
+    "description": "caro",
+    "code": "123",
+    "price": "999",
+    "stock": "4",
+    "category": "X"
+  },
+  {
+    "title": "Arroz",
+    "description": "caro",
+    "code": "123",
+    "price": "999",
+    "stock": "4",
+    "category": "X"
+  },
+  {
+    "id": null,
+    "title": "Limon",
+    "description": "vencidazo",
+    "code": "6548",
+    "price": "10",
+    "stock": "50",
+    "category": "A"
+  },
+  {
+    "id": 1,
+    "title": "Salame milan",
+    "description": "final de horma",
+    "code": "8564",
+    "price": "15",
+    "stock": "4",
+    "category": "alguna"
   }
 ]
